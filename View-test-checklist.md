@@ -7,6 +7,7 @@ The following provides a (quite) comprehensive list of which behaviors need to b
    - [ ] For a media without segments
    - [ ] For a media with segments
 - [ ] iPhone X layout
+- [ ] Split view behaviour on iPad
 - [ ] Responsiveness
    - [ ] Main player layout
    - [ ] Controls
@@ -44,4 +45,3 @@ The following provides a (quite) comprehensive list of which behaviors need to b
    - [ ] iPad
    - [ ] Supported iOS versions
 - [ ] Look for constraint warnings at runtime
-
