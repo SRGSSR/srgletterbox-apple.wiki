@@ -1,16 +1,47 @@
 The following provides a (quite) comprehensive list of which behaviors need to be tested with major changes made to the Letterbox view:
 
-- Accessibility
-- Picture in picture
-- AirPlay
-- Notifications
-   - For a media without segments
-   - For a media with segmnents
-- iPhone X layout
-- Responsiveness
-   - Main player layout
-   - Controls
-   - Continuous playback view
-   - Availability view
-- Behavior after being covered by a modal view
+- [ ] Accessibility
+- [ ] Picture in picture (+ automatic switch from full screen playback)
+- [ ] AirPlay
+- [ ] Notifications
+   - [ ] For a media without segments
+   - [ ] For a media with segments
+- [ ] iPhone X layout
+- [ ] Responsiveness
+   - [ ] Main player layout
+   - [ ] Controls
+   - [ ] Continuous playback view
+   - [ ] Availability view
+- [ ] Behavior after being covered by a modal view
+- [ ] Large font sizes
+- [ ] Memory footprint
+- [ ] Segment
+   - [ ] Selection
+   - [ ] Current segment
+   - [ ] Progress
+   - [ ] Initially selected segment when opening the timeline
+- [ ] Gravity change (only in full screen or if the view covers the whole area)
+- [ ] Behavior with no network
+- [ ] Behavior with bad network
+- [ ] Multilive
+- [ ] Hook / unhook controller to service at runtime, including:
+   - [ ] During countdown
+   - [ ] When an error is displayed
+   - [ ] On the continuous playback view
+- [ ] Timeline display 
+   - [ ] When an error is encountered
+   - [ ] At the end of a scheduled livestream
+- [ ] User activity detection and automatic control hiding
+   - [ ] Tap
+   - [ ] During seeks
+   - [ ] When browsing segments
+- [ ] Behavior with errors
+   - [ ] After initial error has been encountered
+   - [ ] When an error is encountered during playback
+   - [ ] Automatic restart after connection drop
+- [ ] Test on:
+   - [ ] All iPhone types
+   - [ ] iPad
+   - [ ] Supported iOS versions
+- [ ] Look for constraint warnings at runtime
 
