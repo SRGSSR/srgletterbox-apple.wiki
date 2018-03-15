@@ -22,6 +22,7 @@ The following provides a (quite) comprehensive list of which behaviors need to b
    - [ ] Progress
    - [ ] Initially selected segment when opening the timeline
 - [ ] Gravity change (only in full screen or if the view covers the whole area)
+- [ ] Gravity reset on rotation
 - [ ] Behavior with no network
 - [ ] Behavior with bad network
 - [ ] Multilive
@@ -45,3 +46,6 @@ The following provides a (quite) comprehensive list of which behaviors need to b
    - [ ] iPad
    - [ ] Supported iOS versions
 - [ ] Look for constraint warnings at runtime
+- [ ] Countdown transitions:
+   - [ ] 99 days
+   - [ ] 1 day
