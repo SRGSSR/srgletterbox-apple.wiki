@@ -1,7 +1,7 @@
 The following matrix provides a quick overview of Letterbox dependencies for each version. Detailed release notes can be accessed by following the associated links.
 
 | SRG Letterbox | SRG Analytics | SRG Data Provider | SRG Media Player | SRG Appearance | SRG Logger |
-|:-- |:--:|:--:|:--:|:--:|:--:|:--:|
+|:-- |:--:|:--:|:--:|:--:|:--:|
 | [1.7.5](https://github.com/SRGSSR/srgletterbox-ios/releases/tag/1.7.5) | [3.3](https://github.com/SRGSSR/srganalytics-ios/releases/tag/3.3) | [5.6](https://github.com/SRGSSR/srgdataprovider-ios/releases/tag/5.6) | [2.2.2](https://github.com/SRGSSR/SRGMediaPlayer-iOS/releases/tag/2.2.2) | [1.1](https://github.com/SRGSSR/srgappearance-ios/releases/tag/1.1) | [1.0](https://github.com/SRGSSR/srglogger-ios/releases/tag/1.0) |
 | [1.7.4](https://github.com/SRGSSR/srgletterbox-ios/releases/tag/1.7.4) | [3.3](https://github.com/SRGSSR/srganalytics-ios/releases/tag/3.3) | [5.6](https://github.com/SRGSSR/srgdataprovider-ios/releases/tag/5.6) | [2.2.2](https://github.com/SRGSSR/SRGMediaPlayer-iOS/releases/tag/2.2.2) | [1.1](https://github.com/SRGSSR/srgappearance-ios/releases/tag/1.1) | [1.0](https://github.com/SRGSSR/srglogger-ios/releases/tag/1.0) |
 | [1.7.3](https://github.com/SRGSSR/srgletterbox-ios/releases/tag/1.7.3) | [3.3](https://github.com/SRGSSR/srganalytics-ios/releases/tag/3.3) | [5.6](https://github.com/SRGSSR/srgdataprovider-ios/releases/tag/5.6) | [2.2.2](https://github.com/SRGSSR/SRGMediaPlayer-iOS/releases/tag/2.2.2) | [1.1](https://github.com/SRGSSR/srgappearance-ios/releases/tag/1.1) | [1.0](https://github.com/SRGSSR/srglogger-ios/releases/tag/1.0) |
