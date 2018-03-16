@@ -79,11 +79,11 @@ The following provides a (quite) comprehensive list of which behaviors need to b
    - [ ] The player behaves well on all device types (iPhone, iPhone Plus, iPad, iPhone X).
    - [ ] The player behaves well on all supported iOS versions.
 - [ ] All views behave correctly after the player has been covered by a modal view:
-      - [ ] Main player layout.
-      - [ ] Controls.
-      - [ ] Continuous playback view.
-      - [ ] Availability view.
-      - [ ] Error view.
+   - [ ] Main player layout.
+   - [ ] Controls.
+   - [ ] Continuous playback view.
+   - [ ] Availability view.
+   - [ ] Error view.
 - [ ] Connecting and disconnecting a player to a view
    - [ ] The multilive player works correctly. All playback buttons, slider, etc. are correctly synchronized.
    - [ ] When attaching or detaching the player from its view, the view is immediately and correctly refreshed. This is ensured on all views:
