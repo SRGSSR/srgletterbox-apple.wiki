@@ -60,6 +60,8 @@ The following provides a (quite) comprehensive list of which behaviors need to b
    - [ ] When AirPlay is enabled, controls cannot be toggled off anymore.
    - [ ] The previous behavior is restored when AirPlay is exited.
    - [ ] The user interface behaves well, whether AirPlay is enabled after the player has been opened, or whether it was already active before the player was opened. 
+   - [ ] AirPlay and picture in picture are mutually exclusive on compatible devices.
+   - [ ] Correct behavior when a scheduled livestream starts.
 - [ ] iPhone X layout:
    - [ ] Layout is correct in all orientations. Buttons are not placed in the corner.
    - [ ] Bottom controls appear above the home activity indicator.
@@ -111,3 +113,4 @@ The following provides a (quite) comprehensive list of which behaviors need to b
 
 - [ ] Look for constraint warnings at runtime.
 - [ ] Check memory footprint with Instruments.
+- [ ] Perform all checks on various platforms (iPhone, iPad, iPad with picture in picture support) and OS versions.
