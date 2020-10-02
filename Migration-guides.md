@@ -16,7 +16,7 @@ Since SPM is updated with Xcode it is guaranteed that the tool stays on par with
 
 - Xcode automatically manages dependencies when a project is opened. No more external tool has to be run.
 - Compilation times are smaller, as there is no need to build all binaries beforehand (especially if you target several platforms).
-- You can step into library code to understand how a library works, should you encouter an issue or be curious.
+- You can step into library code to understand how a library works, should you encounter an issue or be curious.
 - Startup performance is better as libraries are linked and not dynamically loaded (this could be achieved with Carthage but required static framework integration).
 - Compatibility with Catalyst x86_64 is possible (we'll add it once compatible 3rd party binaries are available, mostly comScore and TagCommander).
 
@@ -36,7 +36,7 @@ We first need to remove all Carthage build products and their references for SRG
 
 ### Adding dependencies with SPM
 
-We now can integrate SRG libaries with SPM:
+We now can integrate SRG libraries with SPM:
 
 1. Go under _File_ > _Swift Packages_ > _Add Package Dependency_ and paste the URL of the git repository for the library you need to integrate (e.g. `https://github.com/SRGSSR/srgletterbox-apple.git` for Letterbox) in the search field.
 1. Press _Enter_ or click on _Next_.
@@ -44,7 +44,7 @@ We now can integrate SRG libaries with SPM:
 1. Press _Enter_ or click on _Next_ and wait. SPM checks out all involved repositories, which might take a few minutes the first time depending on your Internet connection.
 1. When initial checkout ends choose a target to link the library with. Xcode only offers the possibility to link one target during this step, but if needed you can link other targets manually afterwards under their _General_ tab (click the _+_ sign in the _Frameworks, Libraries, and Embedded Content_ section).
 1. If you were importing frameworks in Objective-C using the `#import <LibraryName/LibraryName.h>` syntax, replace such legacy imports with modern `@import LibraryName;`. If you were already using the modern syntax or if your project was written in Swift no changes are required.
-1. If you were using `SRGDataProvider` you must know that the framework has been split in several smaller framweorks for better SPM integration. Check where it is imported and update your code accordingly:
+1. If you were using `SRGDataProvider` you must know that the framework has been split in several smaller frameworks for better SPM integration. Check where it is imported and update your code accordingly:
    - If your code only references model objects, import `SRGDataProviderModel`.
    - If your code references `SRGNetwork`-based requests, import `SRGDataProviderNetwork`.
    - If your code only references an `SRGDataProvider` instance, import `SRGDataProvider`.
@@ -54,7 +54,7 @@ Once this is done your code should compile and link correctly. You should be abl
 
 #### SPM 5.3 code signing workaround
 
-SPM 5.3 has a known issues with code signing of binary dependencies. As a result, attempting to run your app on a phyiscal device might fail if SRG Analytics has been imported (because it references 3rd party binaries). This is most notably the case if you are using SRG Letterbox.
+SPM 5.3 has [a known issue](https://forums.swift.org/t/swiftpm-binarytarget-dependency-and-code-signing/38953/19) with code signing of binary dependencies. As a result, attempting to run your app on a physical device might fail if SRG Analytics has been imported (because it references 3rd party binaries). This is most notably the case if you are using SRG Letterbox.
 
 This issue is due to the fact that binaries transitively imported in a project are copied last and not signed, preventing the application from being correctly run.
 
@@ -79,7 +79,7 @@ Once SPM fixes this issue both scripts can be removed. We will then update these
     
 #### Using companion library products
 
-If you are using SRG Letterbox, SPM makes all libraries required by Letterbox readily available to your project and linked with it. Some Letterbox dependencies, namely SRG Data Provider, provide additional companion libaries like `SRGDataProviderCombine`. These are not referenced by Letterbox and therefore not implicitly made available to your project.
+If you are using SRG Letterbox, SPM makes all libraries required by Letterbox readily available to your project and linked with it. Some Letterbox dependencies, namely SRG Data Provider, provide additional companion libraries like `SRGDataProviderCombine`. These are not referenced by Letterbox and therefore not implicitly made available to your project.
 
 If you want to use such companion libraries you need to add their project as additional explicit dependency to your project first:
 
