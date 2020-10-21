@@ -52,7 +52,7 @@ We now can integrate SRG libraries with SPM:
 
 Once this is done your code should compile and link correctly. You should be able to run it within the simulator as well.
 
-#### SPM 5.3 code signing workaround
+#### SPM 5.3 code signing workaround (Xcode 12.0 and 12.1 only)
 
 SPM 5.3 has [a known issue](https://forums.swift.org/t/swiftpm-binarytarget-dependency-and-code-signing/38953/19) with code signing of binary dependencies. As a result, attempting to run your app on a physical device might fail if SRG Analytics has been imported (because it references 3rd party binaries). This is most notably the case if you are using SRG Letterbox.
 
@@ -65,7 +65,7 @@ Fortunately a workaround exists until this issue has been resolved:
     ```
     echo "${EXPANDED_CODE_SIGN_IDENTITY}" > /tmp/target-name-signing-identity
     ```
-1. Edit the corresponding scheme, open the _Build_ section and add a _Post-action_ run script phase, with the following content (use the same `target-name` as above):
+1. Edit your application scheme, open the _Build_ section and add a _Post-action_ run script phase, with the following content (use the same `target-name` as above):
     
     ```
     CODE_SIGN_IDENTITY=`cat /tmp/target-name-signing-identity`
@@ -76,6 +76,23 @@ Fortunately a workaround exists until this issue has been resolved:
 This workaround needs to be applied to all runnable targets. The first script extracts the signing identity to use (not known to post-actions) and the post-action directly uses it to sign the frameworks embedded in the final products.
 
 Once SPM fixes this issue both scripts can be removed. We will then update these instructions accordingly.
+
+#### SPM 5.3 plugin embedded binary fix (Xcode 12.0 and above)
+
+SPM 5.3 has a known issue if your project contains extensions. In this case binary framework dependencies are incorrectly copied in the `Plugins` folder as well, even if the extension does not actually requires any of these frameworks. This makes App Store Connect submission fail.
+
+Fortunately a workaround exists until this issue has been resolved:
+
+1. Edit your application scheme, open the _Build_ section and add a _Post-action_ run script phase, with the following content:
+    
+    ```
+    find "${TARGET_BUILD_DIR}/${PLUGINS_FOLDER_PATH}" -mindepth 1 -maxdepth 1 -type d -name "*.framework" -exec rm -Rf {} \;
+    ```
+1. Manage your schemes and check that the scheme you just edited is shared.
+
+If your project already includes the code signing post-action fix (see above), you can also choose to add this line to the same existing script.
+
+Once SPM fixes this issue the script can be removed. We will then update these instructions accordingly.
     
 #### Using companion library products
 
